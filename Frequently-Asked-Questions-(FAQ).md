@@ -53,6 +53,12 @@ Excellent question - the installation and setup may look scary, but they really 
 
 That's actually pretty simple - add the links as sources, place them around, and enjoy your "immersive" footage. Check the Usage pages in the Wiki (currently also WIP, come back soon to check them out).
 
+## What's the project's stance on AI use?
+
+Let me put this in a simple way:  
+* No assets have been AI generated, and will never be used officially (unless stated otherwise with a specific note on "Why" and "When will it be changed").
+* Using AI to assist in coding is fine - if I'm honest, a lot of the project so far has been done with the help of AI, as I wouldn't have made it on my own. 
+
 ## I have even more questions!
 
 I hope to expand this FAQ with more questions and more answers over time. But as usual, if you have any questions about this project, feel free to reach out to me and I'll answer whenever I can.

@@ -70,5 +70,5 @@ You will see a new folder as well, called "node_modules". This is a required fol
 
 ---
 
-That's it, our project is ready to be used! See, I told you - the setup only *looks* difficult, when in fact it really isn't.  
+That's it, our project is [ready to be used](Usage-Guide)! See, I told you - the setup only *looks* difficult, when in fact it really isn't.  
 However, I may explore other options to simplify it even more, if possible.

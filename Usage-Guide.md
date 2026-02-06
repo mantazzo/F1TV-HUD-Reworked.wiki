@@ -26,7 +26,7 @@ Of course, there will be a time when you want to stop running the system. Stoppi
 <img width="398" height="80" alt="Shut Down from Controller" src="https://github.com/user-attachments/assets/2c81ec6b-ce11-4eb2-9801-2b57930d5333" />
 
 The text in the image above is only seen when you stop the system through the Controller page.  
-Just closing the Terminal window without initiating the "stop" procedure may leave the server process running until you restart your computer (for exmaple).
+Just closing the Terminal window without initiating the "stop" procedure may leave the server process running until you restart your computer (for example).
 
 ---
 

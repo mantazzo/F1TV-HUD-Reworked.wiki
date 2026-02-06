@@ -4,9 +4,10 @@ The overall setup of these overlays isn't really that difficult, even if it look
 
 While there is an official installation option, I would recommend using "version managers" - they will automate stuff for you, so you just need to select which version to run.  
 The two most well-known "managers" are called [Nodist](https://github.com/nodists/nodist) and [NVM](https://github.com/coreybutler/nvm-windows).  
-This Wiki will also cover how to install both of them and set them up. **Use either one, do not use them both.** Or just use the official installation, if you know what you're doing.
+This Wiki will also cover how to install both of them and set them up. **Use either one, do not use them both.**  
+You can also just use the official installation, if you know what you're doing.
 
-## Step 0a: Installing Nodist and setting up
+## Step 1a: Installing Nodist and setting up
 
 1. Download the installer and run it.  
 The installer can be found [here](https://github.com/nodists/nodist/releases/latest). At the moment, the latest version of the installer is 0.10.3.
@@ -29,7 +30,7 @@ And our setup with Nodist is done! You can check whether the Node.js Runtime wor
 Bonus - if you want to save a few MB of space, and you installed a newer version of the Runtime, you can run `nodist - 20.10` to remove the version Nodist came with.  
 <img width="331" height="257" alt="Nodist Terminal Test and Removal" src="https://github.com/user-attachments/assets/be02c2ce-b40e-43dd-9644-27a0384d4fbb" />
 
-## Step 0b: Installing NVM and setting up
+## Step 1b: Installing NVM and setting up
 
 1. Download the installer.  
 The installer can be found [here](https://github.com/coreybutler/nvm-windows/releases/latest), and the current latest version is 1.2.2 at the time of writing. Make sure that you are downloading the ACTUAL setup.  

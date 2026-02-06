@@ -47,11 +47,11 @@ Unfortunately, I cannot say much. I am a single developer of this project at the
 
 ## Okay, we got so far already - now, how do I set this all up?
 
-Excellent question - the installation and setup may look scary, but they really aren't. You just need to understand how to use your computer and how to use the Command Line (or Terminal, whatever name you prefer). Check the Installation pages in the Wiki (currently WIP, come back soon).
+Excellent question - the installation and setup may look scary, but they really aren't. You just need to understand how to use your computer and how to use the Command Line (or Terminal, whatever name you prefer). [Check the Installation Guide in the Wiki.](Installation-Guide)
 
 ## Right, and how do I use them?
 
-That's actually pretty simple - add the links as sources, place them around, and enjoy your "immersive" footage. Check the Usage pages in the Wiki (currently also WIP, come back soon to check them out).
+That's actually pretty simple - add the links as sources, place them around, and enjoy your "immersive" footage. [Check the Usage Guide page in the Wiki.](Usage-Guide)
 
 ## What's the project's stance on AI use?
 
